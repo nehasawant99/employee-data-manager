@@ -145,7 +145,9 @@ app.get('/report', async (req, res) => {
                             </table>
                         </div>
 
-                        <a class="button-link" href="/">Add Employee</a>
+                        <div style="text-align: center; margin-top: 20px;">
+    <a href="/" class="button-link">Add Employee</a>
+</div>
                     </section>
                 </main>
             </body>
