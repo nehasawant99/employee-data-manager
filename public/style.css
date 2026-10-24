@@ -122,3 +122,11 @@ th {
     background: #f3f5f9;
     font-weight: 700;
 }
+.form-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
